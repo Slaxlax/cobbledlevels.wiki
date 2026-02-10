@@ -11,13 +11,13 @@ The mod dynamically adjusts Pokémon levels based on nearby players' party stren
 # Which scaling methods does Cobbled Levels provide?
 
 As of version 2.0.0, Cobbled Levels provides the following scaling methods:
-* Dimension Scaling
-* Biome Scaling
-* Structure Scaling
-* Party Scaling
-* Distance Scaling
-* Difficulty Scaling
-* Depths Scaling
+* [Dimension Scaling](url)
+* [Biome Scaling](url)
+* [Structure Scaling](url)
+* [Party Scaling](url)
+* [Distance Scaling](url)
+* [Difficulty Scaling](url)
+* [Depths Scaling](url)
 
 # How do these scaling methods interact?
 
