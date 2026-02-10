@@ -11,11 +11,11 @@ Party Scaling adjusts the level of wild Pokémon to be around the median level o
 
 Enables/Disables party scaling.
 
-`"MinVariance": Int`
+`"MinVariance": 7`
 
 **MinVariance** defines the minimum range around the party's median level in which wild Pokémon should spawn. 
 
-E.g. if the player's party has a median level of 40 and the **MinVariance** is set to 10, wild Pokémon can spawn with levels between 30 and 50.
+Example: If the player's party has a median level of 40 and the **MinVariance** is set to 7, wild Pokémon can spawn with levels between 33 and 47.
 
 Please note that the variance can be higher if the level difference between the weakest and strongest Pokémon of a player exceeds the **MinVariance**.
 
