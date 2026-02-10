@@ -27,3 +27,9 @@ Any Pokémon that spawns with a level above **StopScalingOnLvl** will not be sub
 `"ExclusionInterval": 0`
 
 Any number (x) above 0 set in **ExclusionInterval** will cause every x-th Pokémon to not be subject to any scaling method and instead spawn at their original level.
+
+`"ExcludedPokemon": []`
+
+Any species in **ExcludedPokemon** will not be subject to any scaling method.
+
+**Format**: "namespace:species"
