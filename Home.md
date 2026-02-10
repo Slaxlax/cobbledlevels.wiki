@@ -1,6 +1,6 @@
 1. [What is Cobbled Levels?](https://github.com/Slaxlax/cobbledlevels/wiki#what-is-cobbled-levels)
 2. [Which scaling methods does Cobbled Levels provide?](https://github.com/Slaxlax/cobbledlevels/wiki#which-scaling-methods-does-cobbled-levels-provide)
-3. [How do these scaling methods interact?](https://github.com/Slaxlax/cobbledlevels/wiki#how-do-these-scaling-methods-interact]
+3. [How do these scaling methods interact?](https://github.com/Slaxlax/cobbledlevels/wiki#how-do-these-scaling-methods-interact)
 
 # What is Cobbled Levels?
 
