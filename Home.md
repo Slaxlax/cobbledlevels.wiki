@@ -11,13 +11,13 @@ The mod dynamically adjusts Pokémon levels based on nearby players' party stren
 # Which scaling methods does Cobbled Levels provide?
 
 As of version 2.0.0, Cobbled Levels provides the following scaling methods:
-* [Dimension Scaling](url)
-* [Biome Scaling](url)
-* [Structure Scaling](url)
-* [Party Scaling](url)
-* [Distance Scaling](url)
-* [Difficulty Scaling](url)
-* [Depths Scaling](url)
+* [Dimension Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Dimension-Scaling)
+* [Biome Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Biome-Scaling)
+* [Structure Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Structure-Scaling)
+* [Party Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Party-Scaling)
+* [Distance Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Distance-Scaling)
+* [Difficulty Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Difficulty-Scaling)
+* [Depth Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Depth-Scaling)
 
 # How do these scaling methods interact?
 
