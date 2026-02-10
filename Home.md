@@ -20,6 +20,8 @@ As of version 2.0.0, Cobbled Levels provides the following scaling methods:
 * [Depth Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Depth-Scaling)
 * [Species Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Species-Scaling)
 
+Those scaling methods can be further customized with the [General Options](https://github.com/Slaxlax/cobbledlevels/wiki/General-options).
+
 # How do these scaling methods interact?
 
 The different scaling methods each influence the final level. With every option enabled, the following applies:
