@@ -5,7 +5,7 @@
 
 Dimension Scaling ensures that Pokémon always spawn inside the specified level range in a certain dimension.
 
-# Available options:
+# Available options
 
 `"DimensionMinLevel": []`
 
