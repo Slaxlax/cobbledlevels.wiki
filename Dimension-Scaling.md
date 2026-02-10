@@ -1,5 +1,5 @@
-1. [What is Dimension Scaling?](url)
-2. [Available options](url)
+1. [What is Dimension Scaling?](https://github.com/Slaxlax/cobbledlevels/wiki/Dimension-Scaling#what-is-dimension-scaling)
+2. [Available options](https://github.com/Slaxlax/cobbledlevels/wiki/Dimension-Scaling#available-options)
 
 # What is Dimension Scaling?
 
