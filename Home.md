@@ -18,6 +18,7 @@ As of version 2.0.0, Cobbled Levels provides the following scaling methods:
 * [Distance Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Distance-Scaling)
 * [Difficulty Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Difficulty-Scaling)
 * [Depth Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Depth-Scaling)
+* [Species Scaling](https://github.com/Slaxlax/cobbledlevels/wiki/Species-Scaling)
 
 # How do these scaling methods interact?
 
