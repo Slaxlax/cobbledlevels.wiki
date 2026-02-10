@@ -15,6 +15,6 @@ Biome Scaling ensures that Pokémon always spawn inside the specified level rang
 
 `"BiomeMaxLevel": []`
 
-**BiomeaxLevel** can be used to set the maximum level Pokémon should have in a certain biome.
+**BiomeMaxLevel** can be used to set the maximum level Pokémon should have in a certain biome.
 
 **Format**: "namespace:biome: maxLevel"
