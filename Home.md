@@ -6,8 +6,6 @@
 
 Cobbled Levels is a [Cobblemon](https://cobblemon.com/en) sidemod that adds configurable **level scaling and progression control** to wild Pokémon spawns, designed especially to improve exploration and progress on multiplayer servers and in singleplayer worlds!
 
-The mod dynamically adjusts Pokémon levels based on nearby players' party strength, helping keep encounters challenging or making them easier. Server owners can fine-tune how scaling behaves through multiple options, including scaling strengths, variances, biases, and restrictions.
-
 # Which scaling methods does Cobbled Levels provide?
 
 As of version 2.0.0, Cobbled Levels provides the following scaling methods:
