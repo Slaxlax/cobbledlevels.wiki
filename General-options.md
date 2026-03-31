@@ -28,6 +28,12 @@ Any Pokémon that spawns with a level above **StopScalingOnLvl** will not be sub
 
 Any number (x) above 0 set in **ExclusionInterval** will cause every x-th Pokémon to not be subject to any scaling method and instead spawn at their original level.
 
+`"DimensionBlacklist": []`
+
+A list of dimensions in which Cobbled Levels should be disabled.
+
+**Format**: "namespace:dimension", e.g. "minecraft:overworld"
+
 `"ExcludedPokemon": []`
 
 Any species in **ExcludedPokemon** will not be subject to any scaling method.
