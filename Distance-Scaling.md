@@ -74,7 +74,7 @@ Selects which of the **Scaling Types* below should be used.
 
 `"Exponent": 2.0`
 
-The **Exponent* defines how steep the scaling curve should be. A value between 0.0 and 1.0 will cause the levels to increase faster near the spawn and slower in the distance. A value above 1.0 will cause the levels to increase slower near the spawn and faster in the distance.
+The **Exponent** defines how steep the scaling curve should be. A value between 0.0 and 1.0 will cause the levels to increase faster near the spawn and slower in the distance. A value above 1.0 will cause the levels to increase slower near the spawn and faster in the distance.
 
 <img width="936" height="556" alt="image" src="https://github.com/user-attachments/assets/188d4e0b-47b3-4270-9bb2-a23e4d012ec0" />
 
