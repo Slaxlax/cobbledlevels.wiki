@@ -36,7 +36,11 @@ The **Influence** defines how much the level should be influenced by the distanc
 
 **Range**: 0.0 - 1.0
 
-# Available options
+`"ScalingType": LINEAR_SCALING/POWER_SCALING/LOG_SCALING`
+
+Selects which of the **Scaling Types* below should be used.
+
+# Scaling types
 
 <img width="872" height="547" alt="image" src="https://github.com/user-attachments/assets/8040e8ff-92fe-4e8b-9f35-aa67427017ef" />
 
