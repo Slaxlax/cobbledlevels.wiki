@@ -38,7 +38,7 @@ The **Influence** defines how much the level should be influenced by the distanc
 
 # Available options
 
-<img width="872" height="547" alt="image" src="https://github.com/user-attachments/assets/a54246d4-97ea-4b0a-a2bd-0f977b5e9a4c" />
+<img width="872" height="547" alt="image" src="https://github.com/user-attachments/assets/8040e8ff-92fe-4e8b-9f35-aa67427017ef" />
 
 ## Linear scaling
 
