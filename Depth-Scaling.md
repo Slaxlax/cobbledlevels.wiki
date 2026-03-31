@@ -15,9 +15,9 @@ Enables/Disables depth scaling.
 
 The **StartHeight** is the height in blocks at which depth scaling should start.
 
-`"IncreasePerBlock": 0.005`
+`"PercentagePerBlock": 0.005`
 
-**IncreasePerBlock** sets the _percentage_ at which the level should increase per Block depth.
+**PercentagePerBlock** sets the _percentage_ at which the level should increase per Block depth.
 
 `"MaxIncrease": 0.5`
 
