@@ -38,4 +38,4 @@ A list of dimensions in which Cobbled Levels should be disabled.
 
 Any species in **ExcludedPokemon** will not be subject to any scaling method.
 
-**Format**: "namespace:species"
+**Format**: "namespace:species", e.g. "cobblemon:articuno"
